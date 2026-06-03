@@ -19,7 +19,9 @@
     color: aliceblue;
     margim:0 15px;
     font-weight: 600;
-    transition-color: black;
+    transition-color:0.2s;
+}
+
+.cabecalho-menu-botao{
     color:white;
-    
 }
